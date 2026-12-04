@@ -19,7 +19,7 @@ export default function App() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowSplash(false)
-    }, 850)
+    }, 2000)
     return () => clearTimeout(timer)
   }, [])
 

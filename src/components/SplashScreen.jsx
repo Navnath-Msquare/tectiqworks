@@ -7,7 +7,7 @@ export default function SplashScreen({ onSkip }) {
       onClick={onSkip}
       initial={{ opacity: 1 }}
       exit={{ opacity: 0, scale: 1.03 }}
-      transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
       className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#050F2C] bg-navy-circuit px-6 select-none overflow-hidden cursor-pointer"
     >
       {/* Ambient Electric Blue & Cobalt Glow */}
@@ -15,9 +15,9 @@ export default function SplashScreen({ onSkip }) {
 
       {/* Circular Brand Badge */}
       <motion.div
-        initial={{ opacity: 0, scale: 0.88 }}
+        initial={{ opacity: 0, scale: 0.86 }}
         animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
+        transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
         className="relative flex flex-col items-center justify-center w-60 h-60 sm:w-76 sm:h-76 rounded-full bg-[#071742]/85 backdrop-blur-md shadow-[0_0_60px_rgba(29,143,225,0.28)]"
       >
         {/* Fast Circular Ring Border */}
@@ -43,7 +43,7 @@ export default function SplashScreen({ onSkip }) {
             strokeLinecap="round"
             initial={{ pathLength: 0 }}
             animate={{ pathLength: 1 }}
-            transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 1.25, ease: [0.22, 1, 0.36, 1] }}
           />
         </svg>
 
@@ -55,7 +55,7 @@ export default function SplashScreen({ onSkip }) {
           xmlns="http://www.w3.org/2000/svg"
           initial={{ scale: 0.85, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 0.28 }}
+          transition={{ duration: 0.45, delay: 0.1 }}
         >
           <motion.path
             d="M68 27C62 18.5 52.2 13.5 41.5 14C24.5 14.8 11.5 29.2 12 46.2C12.3 56.5 17.5 65.5 25.3 71.2C28.8 73.8 31 77.7 31.5 82H41.5"
@@ -64,7 +64,7 @@ export default function SplashScreen({ onSkip }) {
             strokeLinecap="round"
             initial={{ pathLength: 0 }}
             animate={{ pathLength: 1 }}
-            transition={{ duration: 0.4, ease: 'easeOut' }}
+            transition={{ duration: 0.85, delay: 0.15, ease: 'easeOut' }}
           />
 
           <path
@@ -99,9 +99,9 @@ export default function SplashScreen({ onSkip }) {
 
         {/* Brand Wordmark */}
         <motion.div
-          initial={{ opacity: 0, y: 6 }}
+          initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.28, delay: 0.12 }}
+          transition={{ duration: 0.45, delay: 0.4 }}
           className="text-center leading-none"
         >
           <div className="font-display text-lg sm:text-2xl font-extrabold tracking-[0.14em] uppercase">
