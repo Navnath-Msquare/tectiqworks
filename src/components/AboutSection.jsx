@@ -127,14 +127,15 @@ export default function AboutSection() {
               About TectiqWorks Solutions
             </span>
             <h2 className="font-display text-3xl sm:text-4xl font-bold text-slate-950 leading-tight">
-              Your Trusted Technology Partner in{' '}
-              <span className="text-[#1A4BA1]">Pune &amp; Beyond</span>
+              Your Trusted IT &amp; Software Company in{' '}
+              <span className="text-[#1A4BA1]">Kasarwadi, Pune</span>
             </h2>
             <p className="text-slate-600 leading-relaxed text-base">
-              Led by <strong>{LEADERSHIP_INFO.founder}</strong>, TectiqWorks Solutions is a dedicated
-              software development company headquartered at Gera Imperium Gateway, Kasarwadi, Pune. We
-              build dependable, tailored digital systems that eliminate manual spreadsheets and give
-              business owners full visibility over sales, inventory, and appointments.
+              Led by <strong>{LEADERSHIP_INFO.founder}</strong>, TectiqWorks Solutions is a
+              Pune-based software development company at Gera Imperium Gateway, Kasarwadi, serving
+              clients across India. We deliver custom web development, mobile app development, CRM
+              software, ERP systems, and business automation that replace manual spreadsheets with
+              real-time operational clarity.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-4 pt-2">

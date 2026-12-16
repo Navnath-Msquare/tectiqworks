@@ -52,8 +52,9 @@ export default function Footer() {
           >
             <TectiqLogo variant="dark" compact />
             <p className="text-xs text-slate-300 leading-relaxed max-w-sm">
-              <strong className="text-white">{FOOTER_DATA.tagline}</strong> — Custom Web &amp; Mobile
-              Apps, CRM, Inventory ERP, and Smart Scheduling systems.
+              <strong className="text-white">{FOOTER_DATA.tagline}</strong> in Kasarwadi, Pune —
+              Custom Web Development, Android &amp; iOS Mobile Apps, CRM, Inventory ERP, and
+              Business Automation across India.
             </p>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-sky-400/25 text-[11px] font-semibold text-sky-300">
               <ShieldCheck className="w-3.5 h-3.5" />

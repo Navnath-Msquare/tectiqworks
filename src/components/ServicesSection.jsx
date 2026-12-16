@@ -12,14 +12,14 @@ const SERVICES = [
     id: 'web-mobile',
     icon: Smartphone,
     title: 'Website & Mobile Application',
-    tagline: 'High-speed web portals & Android/iOS apps built for growth',
+    tagline: 'Custom web development, Android & iOS apps built for growth',
     description:
-      'Custom responsive websites, progressive web apps, e-commerce storefronts, and cross-platform Android & iOS mobile applications engineered with clean UI and rock-solid backend APIs.',
+      'Solve slow, outdated online presence with responsive website development in Pune and cross-platform Android & iOS mobile app development—delivering faster customer reach, secure payment APIs, and higher conversions.',
     highlights: [
-      'Responsive React & Next-Gen Web Apps',
-      'Android & iOS Mobile Applications',
-      'Payment Gateway & API Integrations',
-      'SEO-Ready & Lightning-Fast Performance',
+      'Custom Website Development & Web Portals',
+      'Android & iOS Mobile App Development',
+      'Payment Gateway & Third-Party API Integration',
+      'SEO-Friendly, High-Speed User Experience',
     ],
     metric: '99.9% Uptime Architecture',
     accent: 'from-blue-500 to-cyan-400',
@@ -28,14 +28,14 @@ const SERVICES = [
     id: 'crm',
     icon: Users,
     title: 'Customer Relationship Management',
-    tagline: 'Turn leads into loyal customers with automated pipelines',
+    tagline: 'Custom CRM development to eliminate missed leads & follow-ups',
     description:
-      'Tailored CRM platforms that centralize customer data, track every sales enquiry, automate follow-up reminders, and give management real-time conversion visibility.',
+      'Replace scattered spreadsheets with custom CRM software that centralizes customer enquiries, automates WhatsApp and email follow-ups, and gives sales teams clear pipeline visibility to close more deals.',
     highlights: [
-      'Visual Lead & Deal Pipeline Tracking',
-      'Automated WhatsApp & Email Follow-ups',
-      'Role-Based Team Access & Call Logs',
-      'Live Sales Forecasting & Reports',
+      'Visual Lead & Sales Pipeline Management',
+      'Automated WhatsApp & Email Follow-up Workflows',
+      'Role-Based Team Tracking & Call History',
+      'Real-Time Sales Forecasting & Conversion Reports',
     ],
     metric: '3x Faster Lead Follow-up',
     accent: 'from-indigo-500 to-blue-400',
@@ -44,14 +44,14 @@ const SERVICES = [
     id: 'inventory',
     icon: Boxes,
     title: 'Inventory & Business Management',
-    tagline: 'Total control over stock, billing, suppliers & multi-branch ops',
+    tagline: 'End-to-end ERP software for stock, GST billing & multi-branch control',
     description:
-      'Complete business management & ERP solutions with real-time stock alerts, GST invoicing, purchase orders, vendor tracking, and profit analytics across warehouses or retail counters.',
+      'Prevent stockouts, billing errors, and manual reconciliation with custom ERP development and inventory management software—giving distributors, retailers, and enterprises real-time stock alerts and accurate GST invoicing.',
     highlights: [
-      'Real-Time Stock & Low-Inventory Alerts',
-      'GST Billing, Barcode & Invoice Generation',
-      'Purchase Orders & Supplier Ledger',
-      'Multi-Branch Profit & Loss Dashboards',
+      'Real-Time Stock & Low-Inventory Reorder Alerts',
+      'GST Billing, Barcode Scanning & E-Invoicing',
+      'Purchase Orders & Supplier Ledger Automation',
+      'Multi-Branch Profit, Loss & Warehouse Analytics',
     ],
     metric: 'Zero Stockout Visibility',
     accent: 'from-sky-500 to-teal-400',
@@ -60,14 +60,14 @@ const SERVICES = [
     id: 'scheduling',
     icon: CalendarCheck,
     title: 'Appointment & Scheduling Software',
-    tagline: 'Effortless online booking & automated slot management',
+    tagline: 'Automated booking software that reduces no-shows & manual calls',
     description:
-      'Smart scheduling software designed for clinics, salons, consultants, service centers, and enterprises—complete with self-booking portals, staff calendars, and automated reminders.',
+      'Eliminate double-bookings and phone-call bottlenecks with custom appointment software for clinics, salons, consultants, and service centers—featuring 24/7 self-booking and automated WhatsApp/SMS reminders.',
     highlights: [
-      '24/7 Self-Service Online Booking Portal',
-      'Automated SMS / WhatsApp Reminders',
-      'Doctor, Staff & Resource Slot Allocation',
-      'No-Show Reduction & Reschedule Flows',
+      '24/7 Online Self-Service Booking Portal',
+      'Automated SMS & WhatsApp Appointment Reminders',
+      'Doctor, Staff & Resource Calendar Sync',
+      'Instant Rescheduling & No-Show Reduction',
     ],
     metric: '70% Less Manual Coordination',
     accent: 'from-blue-600 to-sky-400',
@@ -109,16 +109,16 @@ export default function ServicesSection({ onSelectService }) {
             >
               <div>
                 <div className="inline-flex items-center px-5 py-1.5 rounded-xl border border-sky-300/40 bg-white/5 text-sky-200 text-sm font-semibold tracking-wide mb-4">
-                  Our Services
+                  IT &amp; Software Services in Pune
                 </div>
                 <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-bold leading-tight">
-                  Software Solutions Built to{' '}
-                  <span className="text-sky-400">Scale Every Operation</span>
+                  Web, App, CRM &amp;{' '}
+                  <span className="text-sky-400">ERP Development Services</span>
                 </h2>
               </div>
               <p className="text-slate-300 max-w-md text-sm sm:text-base leading-relaxed">
-                Dedicated end-to-end engineering for ambitious startups, SMEs, clinics, retailers, and
-                growing enterprises across Pune &amp; India.
+                Practical custom software development by an expert web developer &amp; app developer
+                team in Pune—built to solve real operational bottlenecks across India.
               </p>
             </motion.div>
 

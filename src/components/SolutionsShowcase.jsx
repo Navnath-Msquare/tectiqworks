@@ -95,14 +95,14 @@ export default function SolutionsShowcase({ onSelectService }) {
           className="text-center max-w-3xl mx-auto mb-12"
         >
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 text-[#1A4BA1] text-xs font-bold uppercase tracking-wider mb-3">
-            Interactive Solution Previews
+            Business Software Solutions • Pune, India
           </span>
           <h2 className="font-display text-3xl sm:text-4xl font-bold text-slate-950">
-            See How <span className="text-[#1A4BA1]">TectiqWorks</span> Transforms Daily Operations
+            CRM, ERP &amp; <span className="text-[#1A4BA1]">Business Automation</span> Outcomes
           </h2>
           <p className="text-slate-600 mt-3 text-sm sm:text-base">
-            Switch between our four core software suites to preview the clean interfaces and real-time
-            automation we engineer for your business.
+            Streamline daily workflows, centralize business data, and cut manual work with custom
+            web, mobile, CRM, inventory management, and appointment scheduling software.
           </p>
         </motion.div>
 

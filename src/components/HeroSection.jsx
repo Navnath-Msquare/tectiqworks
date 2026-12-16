@@ -22,21 +22,25 @@ const HEXAGON_SLIDES = [
     src: '/images/slide-web.jpg',
     tag: 'Full-Stack Engineering',
     title: 'Web & Mobile Applications',
+    alt: 'Custom website development and Android and iOS mobile app development in Pune by TectiqWorks Solutions',
   },
   {
     src: '/images/slide-crm.jpg',
     tag: 'Full-Stack Engineering',
     title: 'CRM & Lead Automation',
+    alt: 'Custom CRM software and lead pipeline automation developed by IT company in Pune',
   },
   {
     src: '/images/slide-erp.jpg',
     tag: 'Full-Stack Engineering',
     title: 'Inventory & Business ERP',
+    alt: 'Inventory management and business ERP software development in Kasarwadi, Pune',
   },
   {
     src: '/images/slide-scheduling.jpg',
     tag: 'Full-Stack Engineering',
     title: 'Smart Appointment Scheduling',
+    alt: 'Appointment scheduling software and business automation portal in Pune, India',
   },
 ]
 
@@ -84,11 +88,11 @@ export default function HeroSection() {
           <div className="lg:col-span-6 space-y-6 sm:space-y-7">
             <motion.div variants={fadeUp} initial="hidden" animate="visible" custom={0.1}>
               <h1 className="font-display text-3xl sm:text-5xl lg:text-[2.75rem] xl:text-[3.45rem] font-extrabold tracking-tight text-slate-950 leading-[1.08]">
-                Intelligent{' '}
+                Custom{' '}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#071742] via-[#1A4BA1] to-[#1D8FE1]">
-                  Software
+                  Software Development
                 </span>{' '}
-                Built for Modern Business
+                Company in Pune
               </h1>
             </motion.div>
 
@@ -99,12 +103,12 @@ export default function HeroSection() {
               custom={0.2}
               className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl"
             >
-              From high-converting <strong className="text-slate-900">Websites &amp; Mobile Apps</strong> to
-              automated <strong className="text-slate-900">CRM</strong>,{' '}
-              <strong className="text-slate-900">Inventory &amp; Business Management</strong>, and{' '}
-              <strong className="text-slate-900">Appointment Scheduling Software</strong> —{' '}
-              <span className="text-[#1A4BA1] font-semibold">TectiqWorks Solutions</span> turns complex workflows
-              into effortless digital growth.
+              <span className="text-[#1A4BA1] font-semibold">TectiqWorks Solutions</span> is a trusted IT
+              company in Kasarwadi, Pune serving growing businesses across India with custom{' '}
+              <strong className="text-slate-900">Website &amp; Mobile App Development</strong> (Android
+              &amp; iOS), <strong className="text-slate-900">CRM Software</strong>,{' '}
+              <strong className="text-slate-900">Inventory &amp; ERP Systems</strong>, and{' '}
+              <strong className="text-slate-900">Appointment Scheduling Automation</strong>.
             </motion.p>
 
             {/* Primary CTA Buttons */}
@@ -192,7 +196,7 @@ export default function HeroSection() {
                       <motion.img
                         key={currentSlide.src}
                         src={currentSlide.src}
-                        alt={currentSlide.title}
+                        alt={currentSlide.alt}
                         decoding="async"
                         fetchPriority={activeSlide === 0 ? 'high' : 'auto'}
                         initial={{ opacity: 0, x: 32, scale: 1.04 }}
